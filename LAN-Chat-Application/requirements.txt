@@ -1,0 +1,8 @@
+# LAN Chat Application Dependencies
+#
+# Core text chat, file sharing, history, discovery, and notifications use only
+# the Python 3 Standard Library (socket, threading, tkinter, wave, json, etc.).
+#
+# Optional dependencies for Voice Messages (recording & playback):
+sounddevice>=0.4.6
+numpy>=1.24.0
